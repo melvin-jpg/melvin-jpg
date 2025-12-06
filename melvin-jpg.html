@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Melvin's Valorant Profile Pages</title>
+<style>
+* {margin:0; padding:0; box-sizing:border-box; font-family:'Arial', sans-serif;}
+body {overflow:hidden; color:#f0f0f0; background:#0a0a0a;}
+header {display:flex; justify-content:space-between; align-items:center;
+    padding:20px 50px; background:rgba(0,0,0,0.8); border-bottom:2px solid #e63946;}
+header h1 {font-size:28px; letter-spacing:2px; color:#e63946; text-shadow:0 0 10px #e63946;}
+nav a {margin-left:20px; color:#f0f0f0; text-decoration:none; font-weight:bold; transition:0.3s; cursor:pointer;}
+nav a:hover {color:#e63946;}
+.container {display:flex; height:calc(100vh - 80px);}
+.sidebar {width:280px; background:rgba(10,10,10,0.9); display:flex; flex-direction:column;
+    padding:20px; gap:20px; overflow-y:auto; border-right:2px solid #e63946;}
+.sidebar button {background:#1a1a1a; border:2px solid #e63946; color:#f0f0f0; padding:15px;
+    cursor:pointer; font-weight:bold; transition:0.3s; position:relative; overflow:hidden; display:flex; align-items:center; gap:10px;}
+.sidebar button::before {content:''; position:absolute; top:0; left:-100%; width:100%; height:100%;
+    background: rgba(230,57,70,0.3); transition:0.3s;}
+.sidebar button:hover::before {left:0;}
+.sidebar button:hover {color:#000; background:#e63946;}
+.sidebar button span {width:20px; height:20px; display:inline-block; background-size:cover;}
+.content {flex:1; padding:150px 30px 30px 30px; overflow-y:auto; position:relative; transition:background-image 0.5s ease;}
+.section {display:none; animation:fadeIn 0.5s forwards; position:relative; z-index:1; padding:20px; border-radius:12px;}
+.section.active {display:block;}
+.section h2 {color:#e63946; margin-bottom:15px; border-bottom:2px solid #e63946; padding-bottom:5px; text-shadow:0 0 5px #e63946;}
+.text-content {background:rgba(26,26,26,0.7); color:#f0f0f0; padding:15px; border:1px solid #e63946; border-radius:8px; margin-bottom:20px;}
+img.profile-img {width:250px; border-radius:12px; box-shadow:0 0 20px rgba(230,57,70,0.6); margin-bottom:20px;}
+.glow-overlay {position:absolute; top:0; left:0; width:100%; height:100%; pointer-events:none;
+    box-shadow: inset 0 0 50px rgba(230,57,70,0.4); border-radius:10px; z-index:0;}
+@keyframes fadeIn {from {opacity:0;} to {opacity:1;}}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Melvin's Valorant Profile Pages</h1>
+    <nav>
+        <a onclick="showSpecialSection('profile')">Profile</a>
+        <a onclick="showSpecialSection('settings')">Settings</a>
+        <a onclick="exitApp()">Exit</a>
+    </nav>
+</header>
+
+<div class="container">
+    <div class="sidebar">
+        <button onclick="showSection('physicalSelf')">Physical Self</button>
+        <button onclick="showSection('sexualSelf')">Sexual Self</button>
+        <button onclick="showSection('digitalSelf')">Digital Self</button>
+        <button onclick="showSection('emotionalSelf')">Emotional Self</button>
+        <button onclick="showSection('intellectualSelf')">Intellectual Self</button>
+        <button onclick="showSection('politicalSelf')">Political Self</button>
+        <button onclick="showSection('spiritualSelf')">Spiritual Self</button>
+        <button onclick="showSection('reflection')">Reflection</button>
+        <button onclick="showSection('letterFuture')">Letter to Future Self</button>
+    </div>
+
+    <div class="content" id="content">
+        <div class="glow-overlay"></div>
+
+        <!-- Profile Page -->
+        <div class="section" id="profile" style="background-image:url('https://cdn.discordapp.com/attachments/1271147644265304160/1446413381052530739/f1979fde-b8d0-47c4-a866-9bd932bbad07.jpg?ex=6933e4ef&is=6932936f&hm=eb5af82a5a6063f29c2093d5ba2b76e3e31cac407a2eba725c4bf8ecb05ffa10&'); background-size:cover; background-position:center;">
+            <h2>Profile: Melvin Rex L. Lamprea</h2>
+            <img class="profile-img" src="https://cdn.discordapp.com/attachments/1271147644265304160/1446413381052530739/f1979fde-b8d0-47c4-a866-9bd932bbad07.jpg?ex=6933e4ef&is=6932936f&hm=eb5af82a5a6063f29c2093d5ba2b76e3e31cac407a2eba725c4bf8ecb05ffa10&" alt="Yoru">
+            <p>Hi!  I’m Melvin,  I’m the type of person who lives in motion—whether I’m shooting a shot on the basketball court, chasing a tennis rally, or running just to feel the wind fight back. And when I’m not in game mode, you’ll probably find me battling online through online games, watching movies, or laughing with friends. I love having fun, but I also know how to lock in when it comes to academics. For me, life is all about balance—working hard, enjoying harder, and keeping my priorities straight.</p>
+        </div>
+
+        <!-- Settings Page -->
+        <div class="section" id="settings" style="background-image:url('https://images.unsplash.com/photo-1611952443566-2aa86be5e020?auto=format&fit=crop&w=1500&q=50'); background-size:cover; background-position:center;">
+            <h2>Settings</h2>
+        </div>
+
+        <!-- Self Sections -->
+        <div class="section" id="physicalSelf" style="background-image:url('https://cdn.discordapp.com/attachments/1271147644265304160/1446407576962076712/061afaac-f588-404f-a3b3-350ab02ded91.jpg?ex=6933df87&is=69328e07&hm=465a32180c6aeeb1e36b2af0e212168f8164873226f17ec17efd2c26f8a4702a&'); background-size:cover; background-position:center;">
+            <h2>Physical Self</h2>
+            <img class="profile-img" src="https://cdn.discordapp.com/attachments/1271147644265304160/1446407576962076712/061afaac-f588-404f-a3b3-350ab02ded91.jpg?ex=6933df87&is=69328e07&hm=465a32180c6aeeb1e36b2af0e212168f8164873226f17ec17efd2c26f8a4702a&" alt="Melvin">
+            <div class="text-content">My physical self reflects the natural features I inherited from my parents, who are both Filipino. I have tanned skin and a nose that is not pointy, which are common and beautiful traits within Filipino identity. I am tall because both my mother and father have above-average height, and this has shaped how I carry myself. As I grow older, I’ve learned to embrace who I truly am and appreciate my own unique beauty, seeing my features not as flaws but as parts of what makes me confidently me.
+</div>
+        </div>
+
+        <div class="section" id="sexualSelf" style="background-image:url('https://cdn.discordapp.com/attachments/1271147644265304160/1446413427806306346/a13f88dc-164a-421b-a94a-e4ce498848c1.jpg?ex=6933e4fa&is=6932937a&hm=dd402bd31a67a47748ea82daf6c514719938b5daa30e57187f23f1ba55424de4&'); background-size:cover; background-position:center;">
+            <h2>Sexual Self</h2>
+            <img class="profile-img" src="https://cdn.discordapp.com/attachments/1271147644265304160/1446413427806306346/a13f88dc-164a-421b-a94a-e4ce498848c1.jpg?ex=6933e4fa&is=6932937a&hm=dd402bd31a67a47748ea82daf6c514719938b5daa30e57187f23f1ba55424de4&" alt="Melvin">
+            <div class="text-content">My sexual self is shaped by my environment and personal values. I consider myself somewhat masculine, but I am proud that I do not carry a toxic masculinity mindset. I am attracted to women, yet I show respect to all genders and understand that everyone deserves equality and dignity. I am responsible when it comes to my sexual behavior, as I can control myself and make conscious choices. I’m also aware of the importance of preventing STIs and practicing safe sex, which reflects my maturity and understanding of sexual health.
+</div>
+        </div>
+
+        <div class="section" id="digitalSelf" style="background-image:url('https://cdn.discordapp.com/attachments/1271147644265304160/1446413401822859355/2ec9aa40-80b3-46d9-82b2-2c846ed0f1cf.jpg?ex=6933e4f4&is=69329374&hm=f9cdc51ed47d6d4b8b3241c754382a6a2875ce68fef4a9d74c24989a7b6aaed3&">
+            <h2>Digital Self</h2>
+            <img class="profile-img" src="https://cdn.discordapp.com/attachments/1271147644265304160/1446413401822859355/2ec9aa40-80b3-46d9-82b2-2c846ed0f1cf.jpg?ex=6933e4f4&is=69329374&hm=f9cdc51ed47d6d4b8b3241c754382a6a2875ce68fef4a9d74c24989a7b6aaed3&" alt="Melvin">
+            <div class="text-content">My digital self reflects how I think, behave, and interact in the online world. I make sure to use the internet responsibly by being mindful of what I post and share, knowing that everything online can have lasting effects. I respect others’ privacy and avoid spreading misinformation, harmful content, or anything that could negatively affect someone. I manage my time online, balancing entertainment, learning, and communication in a healthy way. I also understand digital safety—such as protecting my accounts, avoiding suspicious links, and being aware of online risks—so I can maintain a secure and positive digital presence. Overall, my digital self shows that I value respect, responsibility, and awareness whenever I’m connected.</div>
+        </div>
+
+        <div class="section" id="emotionalSelf" style="background-image:url('https://cdn.discordapp.com/attachments/1271147644265304160/1446407263727259648/4db71deb-115f-4137-ac94-005bee4e5bea.jpg?ex=6933df3c&is=69328dbc&hm=cb29b695baae0ebe2511ee53f9b8821318d72f4d3d6f7e3ca3e6db5068f8f217&'); background-size:cover; background-position:center;">
+            <h2>Emotional Self</h2>
+            <img class="profile-img" src="https://cdn.discordapp.com/attachments/1271147644265304160/1446407263727259648/4db71deb-115f-4137-ac94-005bee4e5bea.jpg?ex=6933df3c&is=69328dbc&hm=cb29b695baae0ebe2511ee53f9b8821318d72f4d3d6f7e3ca3e6db5068f8f217&" alt="Melvin">
+            <div class="text-content">My emotional self has grown and developed over time. In the past, I wasn’t very emotionally aware, largely because of the environment I grew up in, where expressing or understanding feelings wasn’t really emphasized. However, as I got older and met new people, I began to realize the importance of recognizing my own emotions and being sensitive to the emotions of others. These experiences helped me become more open, understanding, and emotionally mature, allowing me to handle situations with greater empathy and self-awareness.</div>
+        </div>
+
+        <div class="section" id="intellectualSelf" style="background-image:url('https://cdn.discordapp.com/attachments/1271147644265304160/1446413459876089977/68a2b917-5717-4bc7-a2fb-30c1a82b9120.jpg?ex=6933e501&is=69329381&hm=5c0e1b9670114e44582a73b10c85e3c1fed05425c69b124100874724568add0a&'); background-size:cover; background-position:center;">
+            <h2>Intellectual Self</h2>
+            <img class="profile-img" src="https://cdn.discordapp.com/attachments/1271147644265304160/1446413459876089977/68a2b917-5717-4bc7-a2fb-30c1a82b9120.jpg?ex=6933e501&is=69329381&hm=5c0e1b9670114e44582a73b10c85e3c1fed05425c69b124100874724568add0a&" alt="Melvin">
+            <div class="text-content">My intellectual self is shaped by the way I learn and process information. I am a kinesthetic person, which means I understand things better when I am physically engaged or doing hands-on activities. I also learn visually, so seeing diagrams, videos, or images helps me absorb information more effectively. These learning styles help me understand my strengths and guide me in choosing the best study methods. Knowing that I learn best through movement and visuals allows me to approach tasks in a way that keeps me motivated, focused, and intellectually confident. </div>
+        </div>
+
+        <div class="section" id="politicalSelf" style="background-image:url('https://cdn.discordapp.com/attachments/1271147644265304160/1446413415320125493/1bd4e92e-d63f-4f00-8b32-dc8f92836ef3.jpg?ex=6933e4f7&is=69329377&hm=39e398fb938c8f2369d96156ad242760365f651ebad1eaa410a457d269613d07&'); background-size:cover; background-position:center;">
+            <h2>Political Self</h2>
+            <img class="profile-img" src="https://cdn.discordapp.com/attachments/1271147644265304160/1446413415320125493/1bd4e92e-d63f-4f00-8b32-dc8f92836ef3.jpg?ex=6933e4f7&is=69329377&hm=39e398fb938c8f2369d96156ad242760365f651ebad1eaa410a457d269613d07&" alt="Melvin">
+            <div class="text-content">My political self represents my beliefs and values regarding governance, society, and my responsibilities as a citizen. I aim to stay informed and contribute positively to the community.</div>
+        </div>
+
+        <div class="section" id="spiritualSelf" style="background-image:url('https://cdn.discordapp.com/attachments/1271147644265304160/1446413448341880872/79980424-ce0d-4dc8-8099-2cec9cd6d695.jpg?ex=6933e4ff&is=6932937f&hm=b3df69389de9295a16165d8cc8584bcd2dd67d8c306c04f8bd521efbebb05c75&'); background-size:cover; background-position:center;">
+            <h2>Spiritual Self</h2>
+            <img class="profile-img" src="https://cdn.discordapp.com/attachments/1271147644265304160/1446413448341880872/79980424-ce0d-4dc8-8099-2cec9cd6d695.jpg?ex=6933e4ff&is=6932937f&hm=b3df69389de9295a16165d8cc8584bcd2dd67d8c306c04f8bd521efbebb05c75&" alt="Melvin">
+            <div class="text-content">My spiritual self reflects my beliefs, values, and connection to the greater universe. It guides my purpose, ethics, and sense of inner peace.</div>
+        </div>
+
+        <!-- Reflection Page -->
+        <div class="section" id="reflection" style="background-image:url('https://cdn.discordapp.com/attachments/1271147644265304160/1446418976283431023/96e00b64-af35-4e76-b3ee-1009b725fce2.png?ex=6933ea25&is=693298a5&hm=c3278c990f245a33da83c92e10cb22c9dfe740e95cf05b6a1344b2b5c1e5c77b&'); background-size:cover; background-position:center;">
+            <h2>Reflection</h2>
+            <img class="profile-img" src="https://cdn.discordapp.com/attachments/1271147644265304160/1446418976283431023/96e00b64-af35-4e76-b3ee-1009b725fce2.png?ex=6933ea25&is=693298a5&hm=c3278c990f245a33da83c92e10cb22c9dfe740e95cf05b6a1344b2b5c1e5c77b&" alt="Melvin">
+            <div class="text-content">
+                a. What realizations did you have throughout the course? What have you learned.<br>
+                I realized the importance of self-awareness, balance, and responsibility in both inside or outside the school. I learned to understand myself, my values, and how to apply them in different aspects of life.
+            </div>
+            <div class="text-content">
+                b. How can you apply what you have learned.<br>
+                I can apply these lessons by making conscious choices, to continue to understand myself more and be responsible in my actions and decisions.
+            </div>
+        </div>
+
+        <!-- Letter to Future Self Page -->
+        <div class="section" id="letterFuture" style="background-image:url('https://cdn.discordapp.com/attachments/1271147644265304160/1446418307807842314/7c0beb20-5384-496c-8ae5-4be4c2b914b2.png?ex=6933e985&is=69329805&hm=bbe2f8c4b69ff1a72c55eb096b5898381c1619b4d50d5630839c27dcef2e4261&'); background-size:cover; background-position:center;">
+            <h2>Letter to Future Self</h2>
+            <img class="profile-img" src="https://cdn.discordapp.com/attachments/1271147644265304160/1446418307807842314/7c0beb20-5384-496c-8ae5-4be4c2b914b2.png?ex=6933e985&is=69329805&hm=bbe2f8c4b69ff1a72c55eb096b5898381c1619b4d50d5630839c27dcef2e4261&" alt="Melvin">
+            <div class="text-content">
+                Dear Future Self,<br><br>
+                Hey there. I hope you’re doing well. I know I’m still learning a lot about life—sometimes I try too hard to please people, I procrastinate, and I don’t always notice my own emotions. But I hope by the time you read this, you’ve grown a bit wiser, more patient, and better at understanding yourself and others.
+
+I want you to remember the dreams I have now. I want to be a successful businessman, to have the freedom to travel and see the world—especially Japan—and to stay fit while doing all of it. I hope you’re living that life in a way that makes you happy, not just busy.<br><br>
+
+I hope you’ve learned to take care of yourself, to say no when it matters, and to focus on what really counts. And I hope you still keep a little bit of that carefree, fun side of me—because life shouldn’t just be work and goals.<br><br>
+
+No matter where you are, don’t forget the person who wrote this. Keep chasing your dreams, keep learning, and don’t forget to enjoy every step along the way.<br><br>
+Take care of yourself,<br><br>
+Melvin
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<script>
+function showSection(sectionId){
+    document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
+    document.getElementById(sectionId).classList.add('active');
+}
+function showSpecialSection(sectionId){ showSection(sectionId); }
+function exitApp(){
+    if(confirm("Are you sure you want to exit?")){
+        window.close();
+        window.location.href="about:blank";
+    }
+}
+showSection('physicalSelf');
+</script>
+
+</body>
+</html>
